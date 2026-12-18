@@ -1,0 +1,13 @@
+{
+  "project": "example-tools",
+  "role": "developer",
+  "responsibilities": [
+    "Implement small reproducible changes",
+    "Test regressions",
+    "Provide exact artifact and limitations"
+  ],
+  "limits": [
+    "Offline sample only"
+  ]
+}
+

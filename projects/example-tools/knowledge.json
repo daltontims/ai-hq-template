@@ -1,0 +1,29 @@
+{
+  "project": "example-tools",
+  "cards": [
+    {
+      "id": "TOOL-INPUT",
+      "tags": [
+        "parser",
+        "tests"
+      ],
+      "body": "Fictional example lesson: preserve input order and test explicitly documented empty values."
+    },
+    {
+      "id": "TOOL-RETRY",
+      "tags": [
+        "tests",
+        "reliability"
+      ],
+      "body": "Fictional example lesson: replay events to check idempotency, and distinguish mocked results from actual integration."
+    },
+    {
+      "id": "TOOL-STYLE",
+      "tags": [
+        "visual"
+      ],
+      "body": "Fictional example lesson about interface aesthetics, unrelated to parsing."
+    }
+  ]
+}
+

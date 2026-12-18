@@ -1,0 +1,21 @@
+{
+  "id": "TOOL-001",
+  "project": "example-tools",
+  "role": "developer",
+  "state": "ready",
+  "objective": "Design a validator for fictional sample input",
+  "scope": "Offline synthetic task. No production code, external contact, payment or access changes.",
+  "acceptance": [
+    "Specify empty, malformed and valid cases.",
+    "Demonstrate repeatability and explicitly identify gaps."
+  ],
+  "tags": [
+    "parser",
+    "tests"
+  ],
+  "current": "No actual implementation exists; this is a sample assignment.",
+  "next": "Write the validator proposal and deterministic tests.",
+  "updated_at": "2026-01-01T12:00:00Z",
+  "synthetic": true
+}
+

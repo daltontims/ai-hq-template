@@ -1,0 +1,29 @@
+{
+  "project": "example-docs",
+  "cards": [
+    {
+      "id": "DOC-CLARITY",
+      "tags": [
+        "tutorial",
+        "usability"
+      ],
+      "body": "Fictional example lesson: give one concrete action at a time and explain what successful completion looks like. Verify with an unbriefed reader."
+    },
+    {
+      "id": "DOC-EVIDENCE",
+      "tags": [
+        "usability",
+        "review"
+      ],
+      "body": "Fictional example lesson: record observed confusion separately from editorial preferences."
+    },
+    {
+      "id": "DOC-ARCHIVE",
+      "tags": [
+        "archive"
+      ],
+      "body": "Fictional historical example unrelated to tutorial tasks."
+    }
+  ]
+}
+

@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "project": "example-tools",
+  "task_id": "TOOL-001",
+  "run_id": "sample-run-001",
+  "event": "reviewed",
+  "executor": "example-worker",
+  "requested": {
+    "model": "example-reasoning-model",
+    "effort": "medium"
+  },
+  "provider_observation": null,
+  "tools": [
+    "local test runner"
+  ],
+  "outcome": "Sample result only; no actual worker executed.",
+  "evidence": [
+    "synthetic:example-test-summary"
+  ],
+  "limitations": "Provider runtime absent; fixture demonstrates unknown attribution."
+}
+

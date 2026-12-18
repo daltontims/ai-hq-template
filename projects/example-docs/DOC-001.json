@@ -1,0 +1,21 @@
+{
+  "id": "DOC-001",
+  "project": "example-docs",
+  "role": "editor",
+  "state": "ready",
+  "objective": "Improve a fictional onboarding tutorial",
+  "scope": "Draft privately using synthetic text. No publication, external contact, payment or access changes.",
+  "acceptance": [
+    "A reader can identify the first action and expected result.",
+    "List tested and untested assumptions."
+  ],
+  "tags": [
+    "tutorial",
+    "usability"
+  ],
+  "current": "An illustrative first draft exists; no human usability test has occurred.",
+  "next": "Draft a revised first paragraph and a simple usability check.",
+  "updated_at": "2026-01-01T12:00:00Z",
+  "synthetic": true
+}
+

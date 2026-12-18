@@ -1,0 +1,13 @@
+{
+  "project": "example-docs",
+  "role": "editor",
+  "responsibilities": [
+    "Improve tutorial clarity",
+    "Preserve factual accuracy",
+    "Return exact before/after and feedback coverage"
+  ],
+  "limits": [
+    "No publication or real user data in the sample"
+  ]
+}
+
